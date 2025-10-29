@@ -1,0 +1,63 @@
+/* Shared styles across all pages */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+/* Animation for product cards */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom button styles */
+.btn-primary {
+    background-color: #047857;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #065f46;
+    transform: translateY(-2px);
+}
+
+/* SEO optimized content styles */
+.seo-content h2 {
+    color: #065f46;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.seo-content h3 {
+    color: #047857;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.seo-content ul {
+    margin-bottom: 1.5rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 640px) {
+    .hero-text {
+        text-align: center;
+    }
+    
+    .hero-image {
+        margin-top: 2rem;
+    }
+}
